@@ -1,0 +1,25 @@
+#######################################
+# Syntax Coloring Map For FastInOut
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+FastInOut	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+changeMode	KEYWORD2
+read	KEYWORD2
+write	KEYWORD2
+reset	KEYWORD2
+set	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+attachedPin	LITERAL1
